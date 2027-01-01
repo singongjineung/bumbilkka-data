@@ -1,17 +1,17 @@
 {
  "visitor_lag_days": 31,
- "enrich_last_run": "2027-01-01",
+ "enrich_last_run": "2027-01-02",
  "enrich_done_today": 0,
  "enrich_pending": 0,
- "last_success": "2027-01-01",
- "last_attempt": "2027-01-01",
+ "last_success": "2027-01-02",
+ "last_attempt": "2027-01-02",
  "last_error": null,
  "calls_used": {
   "TatsCnctrRateService": 274,
   "KorService2": 1,
   "DataLabService": 7
  },
- "elapsed_sec": 113.6,
+ "elapsed_sec": 101.4,
  "coverage": {
   "spots": 7561,
   "sigungu_ok": 225,
